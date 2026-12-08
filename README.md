@@ -3,7 +3,7 @@
 Watch my capstone presentations https://youtu.be/2lyb-0j4Vso 
 
 # Small Business Loan Portfolio Analysis
-Read the Finance Capstone Report (pdf)
+Read the Finance Capstone Report (pdf) https://github.com/AJDino1234/finance-capstone/blob/main/Finance_Capstone_Report.pdf
 
 ## How to run 
 1: Clone the download this repository and open the finance-capstone folder in a terminal. 
